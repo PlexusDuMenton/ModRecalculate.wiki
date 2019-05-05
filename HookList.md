@@ -6,8 +6,6 @@
 
 * InfusionEffect
 
-* KnurlMaxHpEffect
-
 * ItemBoosHpEffect
 
 * HealthRecalculation
@@ -16,15 +14,9 @@
 
 * TranscendenceEffect
 
-* ShieldItemEffect
-
 * ShieldRecalculation
 ***
 * CharacterDefaultRegen
-
-* SlugEffect
-
-* KnurlRegenEffect
 
 * HealthDecayEffect
 
@@ -32,10 +24,6 @@
 
 ***
 * CharacterDefaultSpeed
-
-* RedWimpHoofEffect
-
-* EnergyDrinkEffect
 
 * BettleJuiceSpeedEffect
 
@@ -55,21 +43,15 @@
 ***
 * CharacterDefaultAttackSpeed
 
-* SyringueEffect
-
 * BettleJuiceAttackSpeedEffect
 
 * AttackSpeedRecalculation
 ***
 * CharacterDefaultCrit
 
-* GlassesEffect
-
 * CritRecalculation
 ***
 * CharacterDefaultArmor
-
-* BucklerEffect
 
 * ArmorRecalculation
 ***
