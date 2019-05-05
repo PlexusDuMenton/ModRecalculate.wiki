@@ -1,5 +1,7 @@
 * ModifyItem
 	
+***
+
 * CharacterDefaultHealth
 
 * InfusionEffect
@@ -9,7 +11,7 @@
 * ItemBoosHpEffect
 
 * HealthRecalculation
-
+***
 * CharacterDefaultShield
 
 * TranscendenceEffect
@@ -17,7 +19,7 @@
 * ShieldItemEffect
 
 * ShieldRecalculation
-
+***
 * CharacterDefaultRegen
 
 * SlugEffect
@@ -28,7 +30,7 @@
 
 * RegenRecalculation
 
-
+***
 * CharacterDefaultSpeed
 
 * RedWimpHoofEffect
@@ -42,7 +44,7 @@
 * JumpPower
 
 * JumpCount
-
+***
 * CharacterDefaultDamage
 
 * BettleJuiceDamageEffect
@@ -50,7 +52,7 @@
 * DamageBoostEffect
 
 * DamageRecalculation
-
+***
 * CharacterDefaultAttackSpeed
 
 * SyringueEffect
@@ -58,33 +60,33 @@
 * BettleJuiceAttackSpeedEffect
 
 * AttackSpeedRecalculation
-
+***
 * CharacterDefaultCrit
 
 * GlassesEffect
 
 * CritRecalculation
-
+***
 * CharacterDefaultArmor
 
 * BucklerEffect
 
 * ArmorRecalculation
-
+***
 * AlienHeadEffect
 
 * CoolDownRecalculation
-
+***
 * PrimaryCoolDownMultiplier
 
 * PrimaryStackCount
-
+***
 * SecondaryCoolDownMultiplier
 
 * SecondaryStackCount
-
+***
 * UtilityCoolDownMultiplier
 
 * UtilityStackCount
-            
+***
 * PostRecalculate
