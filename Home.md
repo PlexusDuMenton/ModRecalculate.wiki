@@ -2,13 +2,21 @@
 
 Mod recalculate, is an API to help moder : 
 
-*Modify Character stats based on custom rule
+Modify Character stats based on custom rule
 
-*Modify Items Stats and Effect
+Modify Items Stats and Effect
 
 
 
-*TODO : *
+
+
+
+
+***
+
+
+
+*TODO :*
 
 *Add OnKillEffect to Items*
 
